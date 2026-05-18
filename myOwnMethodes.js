@@ -1,3 +1,4 @@
+
 // !1. polyfill of custom forEach
 Array.prototype.myForEach = function (callback) {
   for (let i = 0; i < this.length; i++) {
@@ -8,6 +9,7 @@ Array.prototype.myForEach = function (callback) {
 [1, 2, 3, 4, 5].myForEach((element) => {
   console.log(element);
 });
+
 
 // !2. polyfill of custom map
 
@@ -21,6 +23,7 @@ Array.prototype.myMap = function (callback) {
 };
 
 console.log([1, 2, 3, 4, 5].myMap((element) => element * 3));
+
 
 // !3. polyfill of custom reduce
 
@@ -47,7 +50,7 @@ console.log(
 );
 
 
-// !3. polyfill of custom filter
+// !4. polyfill of custom filter
 
 Array.prototype.myfilter = function (callback) {
   let myFilterArray = [];
